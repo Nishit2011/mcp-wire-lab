@@ -1,0 +1,17 @@
+{
+  "name": "mcp-wire-lab-server",
+  "version": "1.0.0",
+  "description": "MCP Wire Lab - reading-list MCP server",
+  "scripts": {
+    "start": "node src/server.js",
+    "inspect": "npx @modelcontextprotocol/inspector node src/server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
